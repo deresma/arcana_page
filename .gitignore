@@ -1,0 +1,15 @@
+# Secret keys - NEVER committed
+.env
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor / operating system files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

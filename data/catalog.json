@@ -1,0 +1,660 @@
+{
+  "_note": "Arcana & Page fictional catalog. All series, authors and publishers are invented. The 'spoiler_notes' field is internal only and is never sent to the Editor agent.",
+  "trope_labels": {
+    "enemies_to_lovers": "enemies to lovers",
+    "slow_burn": "slow burn",
+    "found_family": "found family",
+    "fae_courts": "fae courts",
+    "chosen_one": "chosen one",
+    "forced_proximity": "forced proximity",
+    "academy": "magic academy",
+    "dragon_riders": "dragon riders",
+    "cozy_magic": "cozy magic",
+    "morally_grey": "morally grey characters",
+    "court_intrigue": "court intrigue",
+    "second_chance": "second chance",
+    "witches": "witches",
+    "quest": "quest",
+    "grumpy_sunshine": "grumpy and sunshine"
+  },
+  "series": [
+    {
+      "id": "S01",
+      "series_title": "Ash and Amber",
+      "author": "Leyla Sariyildiz",
+      "publisher": "Amber Press",
+      "books": [
+        {
+          "title": "Ash and Amber",
+          "pages": 412
+        },
+        {
+          "title": "The Amber Oath",
+          "pages": 388
+        },
+        {
+          "title": "A Crown of Ash",
+          "pages": 455
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "fae_courts",
+        "court_intrigue"
+      ],
+      "tone": "balanced",
+      "ending_weight": "medium",
+      "pace": "medium",
+      "price_try": 189,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-12-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A fire-fae envoy is sent to the ice palace that has oppressed her people for years to negotiate peace; across the table sits the palace's coldest advisor.",
+      "spoiler_notes": "In the third book a beloved side character sacrifices themself; the ending is bittersweet."
+    },
+    {
+      "id": "S02",
+      "series_title": "The Thorned Crown Accord",
+      "author": "Mira Vandeross",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "The Thorned Crown",
+          "pages": 356
+        },
+        {
+          "title": "The Crownless Queen",
+          "pages": 372
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "forced_proximity",
+        "fae_courts"
+      ],
+      "tone": "balanced",
+      "ending_weight": "light",
+      "pace": "medium",
+      "price_try": 149,
+      "license": {
+        "status": "expired",
+        "valid_until": "2026-06-30",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "Under the terms of a treaty, a young diplomat must spend a winter in the same castle as the heir of the enemy kingdom.",
+      "spoiler_notes": "The pair end up uniting the two kingdoms; happy ending."
+    },
+    {
+      "id": "S03",
+      "series_title": "The Tea-Scented Wizard's Shop",
+      "author": "Defne Aksogut",
+      "publisher": "Compass & Wand",
+      "books": [
+        {
+          "title": "The Tea-Scented Wizard's Shop",
+          "pages": 298
+        },
+        {
+          "title": "Cinnamon and Charms",
+          "pages": 276
+        }
+      ],
+      "tropes": [
+        "grumpy_sunshine",
+        "cozy_magic",
+        "witches",
+        "slow_burn"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "slow",
+      "price_try": 99,
+      "license": {
+        "status": "active",
+        "valid_until": "2028-03-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A grumpy potion master has to share his counter with the cheerful apprentice witch who moves in upstairs.",
+      "spoiler_notes": "The shop is saved and the pair stay together; no dramatic losses."
+    },
+    {
+      "id": "S04",
+      "series_title": "The Rebel Heir of the Dragon Academy",
+      "author": "Kaan Demirkanat",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "The Rebel Heir",
+          "pages": 498
+        },
+        {
+          "title": "Scales and Vows",
+          "pages": 521
+        },
+        {
+          "title": "The Last Flight",
+          "pages": 540
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "academy",
+        "dragon_riders"
+      ],
+      "tone": "balanced",
+      "ending_weight": "medium",
+      "pace": "fast",
+      "price_try": 229,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-09-30",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A rebel girl forced into the dragon riders' academy is put under the watch of the class's best and least-liked student.",
+      "spoiler_notes": "One of the dragons dies in book two; the ending is hopeful but carries losses."
+    },
+    {
+      "id": "S05",
+      "series_title": "Chronicles of the Midnight Tribunal",
+      "author": "Selin Karagece",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "The Midnight Tribunal",
+          "pages": 470
+        },
+        {
+          "title": "Blood Pact",
+          "pages": 489
+        },
+        {
+          "title": "Throne of Shadows",
+          "pages": 512
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "morally_grey",
+        "court_intrigue"
+      ],
+      "tone": "dark",
+      "ending_weight": "heavy",
+      "pace": "slow",
+      "price_try": 249,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-12-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "The tribunal's assassin infiltrates the palace as the bodyguard of the prince she was sent to kill.",
+      "spoiler_notes": "One of the leads dies at the end; tragic ending."
+    },
+    {
+      "id": "S06",
+      "series_title": "The Wind's Salted Oath",
+      "author": "Ada Poyrazoglu",
+      "publisher": "Compass & Wand",
+      "books": [
+        {
+          "title": "The Salted Oath",
+          "pages": 334
+        },
+        {
+          "title": "The Storm Map",
+          "pages": 351
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "forced_proximity",
+        "quest"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "fast",
+      "price_try": 129,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-06-30",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "Two rival pirate captains are forced to sail on the same ship in search of a lost wind compass.",
+      "spoiler_notes": "The treasure is found and the two captains become partners; cheerful ending."
+    },
+    {
+      "id": "S07",
+      "series_title": "Moonlight Academy",
+      "author": "Nil Gumussu",
+      "publisher": "Amber Press",
+      "books": [
+        {
+          "title": "Moonlight Academy",
+          "pages": 310
+        },
+        {
+          "title": "The Silver Term",
+          "pages": 325
+        },
+        {
+          "title": "Full Moon Graduation",
+          "pages": 340
+        }
+      ],
+      "tropes": [
+        "academy",
+        "found_family",
+        "slow_burn"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "slow",
+      "price_try": 119,
+      "license": {
+        "status": "active",
+        "valid_until": "2028-01-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A student whose magic awakens late builds a family of her own in the academy's forgotten tower.",
+      "spoiler_notes": "Everyone graduates; warm ending."
+    },
+    {
+      "id": "S08",
+      "series_title": "The City of Seven Gates",
+      "author": "Emre Taskapi",
+      "publisher": "Compass & Wand",
+      "books": [
+        {
+          "title": "The First Gate",
+          "pages": 402
+        },
+        {
+          "title": "The Fourth Gate",
+          "pages": 418
+        },
+        {
+          "title": "The Seventh Gate",
+          "pages": 436
+        }
+      ],
+      "tropes": [
+        "quest",
+        "found_family",
+        "chosen_one"
+      ],
+      "tone": "balanced",
+      "ending_weight": "medium",
+      "pace": "medium",
+      "price_try": 159,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-10-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "In a city where every gate opens onto another world, a thief discovers she carries the key, and gathers companions.",
+      "spoiler_notes": "One gate closes forever and a companion is left behind."
+    },
+    {
+      "id": "S09",
+      "series_title": "The Witch Hunter's Forbidden Letters",
+      "author": "Mira Vandeross",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "Forbidden Letters",
+          "pages": 288
+        },
+        {
+          "title": "The Unsealed Letter",
+          "pages": 301
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "witches",
+        "second_chance"
+      ],
+      "tone": "balanced",
+      "ending_weight": "light",
+      "pace": "medium",
+      "price_try": 139,
+      "license": {
+        "status": "pending",
+        "valid_until": "2027-03-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A former witch hunter confronts his past through letters from the witch he let escape years ago.",
+      "spoiler_notes": "The pair reconcile and start a new life together."
+    },
+    {
+      "id": "S10",
+      "series_title": "The Bone Throne",
+      "author": "Baran Kuzgun",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "The Bone Throne",
+          "pages": 530
+        },
+        {
+          "title": "The Bone Crown",
+          "pages": 548
+        }
+      ],
+      "tropes": [
+        "chosen_one",
+        "morally_grey"
+      ],
+      "tone": "dark",
+      "ending_weight": "heavy",
+      "pace": "slow",
+      "price_try": 199,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-12-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A gravekeeper who can hear the dead is declared the only rightful heir to the empty bone throne.",
+      "spoiler_notes": "The hero takes the throne but loses everyone they love."
+    },
+    {
+      "id": "S11",
+      "series_title": "Tales of the Misty Harbor",
+      "author": "Defne Aksogut",
+      "publisher": "Compass & Wand",
+      "books": [
+        {
+          "title": "The Misty Harbor",
+          "pages": 260
+        },
+        {
+          "title": "The Lighthouse Keeper's Cat",
+          "pages": 244
+        }
+      ],
+      "tropes": [
+        "cozy_magic",
+        "found_family",
+        "grumpy_sunshine"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "slow",
+      "price_try": 89,
+      "license": {
+        "status": "active",
+        "valid_until": "2028-06-30",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "In a small harbor town, the grumpy keeper of an enchanted lighthouse meets a baker who has just moved to town.",
+      "spoiler_notes": "The town festival is saved; completely peaceful ending."
+    },
+    {
+      "id": "S12",
+      "series_title": "The Star Cartographer's Daughter",
+      "author": "Nil Gumussu",
+      "publisher": "Amber Press",
+      "books": [
+        {
+          "title": "The Star Map",
+          "pages": 365
+        },
+        {
+          "title": "The Lost Constellation",
+          "pages": 380
+        }
+      ],
+      "tropes": [
+        "quest",
+        "slow_burn",
+        "second_chance"
+      ],
+      "tone": "balanced",
+      "ending_weight": "medium",
+      "pace": "slow",
+      "price_try": 169,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-08-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A cartographer sets out to finish her father's unfinished star map and ends up on the same expedition as her former fiance.",
+      "spoiler_notes": "She completes the map, but learning her father's fate is sad."
+    },
+    {
+      "id": "S13",
+      "series_title": "Hostage of the Storm Prince",
+      "author": "Ece Yildirimhan",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "The Hostage",
+          "pages": 420
+        },
+        {
+          "title": "The Storm Oath",
+          "pages": 441
+        },
+        {
+          "title": "The Lightning Crown",
+          "pages": 458
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "forced_proximity",
+        "court_intrigue",
+        "fae_courts"
+      ],
+      "tone": "balanced",
+      "ending_weight": "medium",
+      "pace": "medium",
+      "price_try": 179,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-11-30",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A princess handed over as a hostage to end a war learns the balance of power in the palace of the storm prince who holds her.",
+      "spoiler_notes": "A sibling is lost in the fight for the throne; a happy but scarred ending."
+    },
+    {
+      "id": "S14",
+      "series_title": "The Silver Fox Guild",
+      "author": "Ada Poyrazoglu",
+      "publisher": "Compass & Wand",
+      "books": [
+        {
+          "title": "The Silver Fox",
+          "pages": 318
+        },
+        {
+          "title": "The Guild Game",
+          "pages": 329
+        }
+      ],
+      "tropes": [
+        "enemies_to_lovers",
+        "found_family",
+        "quest",
+        "grumpy_sunshine"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "fast",
+      "price_try": 109,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-12-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "Two rival thieves' guilds form a reluctant alliance to crack the city's best-guarded vault.",
+      "spoiler_notes": "The heist succeeds and the guilds merge; funny and happy ending."
+    },
+    {
+      "id": "S15",
+      "series_title": "Waltz of the Dead Stars",
+      "author": "Selin Karagece",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "Dead Stars",
+          "pages": 444
+        },
+        {
+          "title": "The Last Waltz",
+          "pages": 462
+        }
+      ],
+      "tropes": [
+        "morally_grey",
+        "slow_burn",
+        "second_chance"
+      ],
+      "tone": "dark",
+      "ending_weight": "heavy",
+      "pace": "slow",
+      "price_try": 209,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-12-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "The last dance between a mage who ages a year with every full moon and the former love who cursed him.",
+      "spoiler_notes": "The curse is never lifted; a sorrowful farewell ending."
+    },
+    {
+      "id": "S16",
+      "series_title": "The Garden of Honey and Magic",
+      "author": "Defne Aksogut",
+      "publisher": "Amber Press",
+      "books": [
+        {
+          "title": "Honey and Magic",
+          "pages": 272
+        },
+        {
+          "title": "The Bee Queen",
+          "pages": 288
+        }
+      ],
+      "tropes": [
+        "cozy_magic",
+        "witches",
+        "slow_burn"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "slow",
+      "price_try": 95,
+      "license": {
+        "status": "active",
+        "valid_until": "2028-02-29",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A young city witch inherits her grandmother's garden full of talking bees and starts a new life.",
+      "spoiler_notes": "The garden is saved; warm ending."
+    },
+    {
+      "id": "S17",
+      "series_title": "The Broken Wings Accord",
+      "author": "Kaan Demirkanat",
+      "publisher": "Midnight Ink",
+      "books": [
+        {
+          "title": "Broken Wings",
+          "pages": 476
+        },
+        {
+          "title": "The Fire Accord",
+          "pages": 492
+        }
+      ],
+      "tropes": [
+        "dragon_riders",
+        "enemies_to_lovers",
+        "chosen_one"
+      ],
+      "tone": "dark",
+      "ending_weight": "medium",
+      "pace": "fast",
+      "price_try": 219,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-07-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A rider whose dragon was wounded in battle is forced to ask the enemy army's dragon healer for help.",
+      "spoiler_notes": "The dragon survives, but one of its wings never heals."
+    },
+    {
+      "id": "S18",
+      "series_title": "The Palace Cook's Secret",
+      "author": "Ece Yildirimhan",
+      "publisher": "Amber Press",
+      "books": [
+        {
+          "title": "The Palace Kitchen",
+          "pages": 302
+        },
+        {
+          "title": "The Poisoned Dessert",
+          "pages": 315
+        }
+      ],
+      "tropes": [
+        "court_intrigue",
+        "grumpy_sunshine",
+        "enemies_to_lovers"
+      ],
+      "tone": "light",
+      "ending_weight": "light",
+      "pace": "medium",
+      "price_try": 119,
+      "license": {
+        "status": "active",
+        "valid_until": "2027-12-31",
+        "formats": [
+          "ebook"
+        ]
+      },
+      "premise": "A cheerful cook who sneaks into the royal kitchen teams up with the grumpy head taster to uncover a poisoning plot.",
+      "spoiler_notes": "The plot is solved and the pair open an inn together."
+    }
+  ]
+}
