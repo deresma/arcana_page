@@ -1,6 +1,6 @@
 # Arcana & Page: An Agentic Romantasy Curation Studio
 
-**GitHub:** _(link to be added before submission)_
+**GitHub:** https://github.com/deresma/arcana_page
 
 **Course:** YBS316 Object-Oriented Programming, Piri Reis University, 2026–2027 Fall
 **Student:** Esmanur Dere, 20230305003, Section 1
